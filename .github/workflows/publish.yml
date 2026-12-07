@@ -108,7 +108,7 @@ jobs:
       - run: pip install jsonschema
 
       - id: pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Build and sign
         env:
@@ -153,12 +153,12 @@ jobs:
             echo "Your page with both, and the list of apps: $SITE/"
           } >> "$GITHUB_STEP_SUMMARY"
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
   # GitHub switches off daily runs in a repo with no activity for 60 days, and
   # publishing doesn't count as activity. This switches the daily run back on each day.
