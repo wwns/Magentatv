@@ -12,6 +12,13 @@
       "url": "wwns/Magentatv",
       "displayName": "MagentaTV",
       "source_url": "https://github.com/wwns/Magentatv"
+    },
+    {
+      "id": "tizen5youtube",
+      "category": "streaming",
+      "url": "wwns/Tizen5YouTube",
+      "displayName": "Tizen5YouTube",
+      "source_url": "https://github.com/wwns/Tizen5YouTube"
     }
   ]
 }
