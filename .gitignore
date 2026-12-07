@@ -1,0 +1,12 @@
+proxy/node_modules/
+proxy/.cache/
+*-signed.wgt
+*.tmp
+.DS_Store
+magentatv.code-workspace
+icon_1280x720.png
+icon_16b9.png
+icon_512x423.png
+icon_512x512.png
+launcher_bg_1920x1080.jpg
+launcher_logo_1920x1080.png

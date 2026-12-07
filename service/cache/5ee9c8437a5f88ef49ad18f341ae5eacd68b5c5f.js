@@ -1,0 +1,6 @@
+System.register([], function(e, t) {
+  "use strict";
+  return { execute: function() {
+    e("c", "data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'?%3e%3csvg%20width='30px'%20height='24px'%20viewBox='0%200%2030%2024'%20version='1.1'%20xmlns='http://www.w3.org/2000/svg'%20xmlns:xlink='http://www.w3.org/1999/xlink'%3e%3ctitle%3e12B7F36C-6ABC-49AA-ABEF-95354685A93A%3c/title%3e%3cg%20id='EPG'%20stroke='none'%20stroke-width='1'%20fill='none'%20fill-rule='evenodd'%3e%3cg%20id='EPG---Desktop---1440px-Width---Hover'%20transform='translate(-44.000000,%20-253.000000)'%20fill='%23FFFFFF'%20fill-rule='nonzero'%3e%3cg%20id='Channels'%20transform='translate(0.000000,%20222.000000)'%3e%3cg%20id='logo/ard'%20transform='translate(44.000000,%2031.000000)'%3e%3cpath%20d='M21.5,22%20C21.7761424,22%2022,22.2238576%2022,22.5%20L22,22.5%20L22,23.5%20L8,23.5%20L8,22.5%20C8,22.2238576%208.22385763,22%208.5,22%20L8.5,22%20Z%20M29,0.5%20C29.5522847,0.5%2030,0.94771525%2030,1.5%20L30,1.5%20L30,19%20C30,19.5522847%2029.5522847,20%2029,20%20L29,20%20L17.5,20%20L17.5,21%20L13,21%20L13,20%20L1,20%20C0.44771525,20%200,19.5522847%200,19%20L0,19%20L0,1.5%20C0,0.94771525%200.44771525,0.5%201,0.5%20L1,0.5%20Z%20M28.5,2%20L1.5,2%20L1.5,18.5%20L28.5,18.5%20L28.5,2%20Z'%20id='Combined-Shape'%3e%3c/path%3e%3c/g%3e%3c/g%3e%3c/g%3e%3c/g%3e%3c/svg%3e");
+  } };
+});

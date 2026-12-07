@@ -1,0 +1,35 @@
+import { u as e, ap as i, p as t, e as a, cc as n, v as o, cd as s, R as l, q as r, S as d, n as c, m as h, f2 as p, H as g, iv as m, a as x, Q as f, b as u, T as b, j as E, y as w, iw as T, x as v, F as I, ej as k, z as C, cj as N, c9 as S, a3 as y, dq as A, am as O, fe as L, fg as _, fd as z, d0 as P, gn as j, cS as H } from "./index-Dm4QOFeS.js";
+import { e as R } from "./extractEndPointFromDeeplinkQuery-DNVU5mzu.js";
+const B = e.section.withConfig({ componentId: "sc-3b028dda-0" })(["position:relative;padding:20px 0;&:first-child{padding-top:23px;}"]), W = e.a.withConfig({ componentId: "sc-3b028dda-1" })(["letter-spacing:2px;color:", ";text-transform:uppercase;font-size:", ";line-height:", ";@media (max-width:", "px){font-size:", ";line-height:", ";}@media (max-width:", "px){line-height:", ";font-size:", ";}"], c.white, t.title, r.height28, a.tabletPortrait, t.subHeading, r.height20, a.mobileLarge, r.EIGHTEEN, t.paragraph), M = e.section.withConfig({ componentId: "sc-3b028dda-2" })(["min-height:", ";height:auto;width:auto;font-size:", ";display:flex;align-items:center;justify-content:center;@media (max-width:", "px){font-size:", ";min-height:75px;}@media (max-width:", "px){font-size:", ";}"], i.ONE_SIXTY, t.largeTitle, a.tabletPortrait, t.title, a.mobileLarge, t.heading), D = e.div.withConfig({ componentId: "sc-3b028dda-5" })(["margin:", ";margin-bottom:48px;overflow:", ";.heading{font-size:", ";font-family:", ";letter-spacing:2px;}.arrow{&.arrow-prev:after,&.arrow-next:before{content:'';height:100%;width:50px;background:transparent;z-index:-1;left:0;top:0;display:block;position:absolute;}&.arrow-next:before{right:0;}}.slick-slider{margin:", " 0 0;}.slick-slide > div{width:100%;}.slick-list{margin:", ";}@media (max-width:", "px){margin:", ";margin-bottom:30px;.heading{font-size:", ";line-height:", ";}.slick-list{margin:", ";}}@media (max-width:", "px){margin:", ";margin-bottom:30px;.slick-list{margin:", ";}}@media (max-width:", "px){.heading{font-size:", ";line-height:", ";}}"], n.WEB, (e2) => e2.overflowAllowed && !e2.showPortrait ? "hidden" : "initial", t.heading, o.bold, s.HEADER_TO_TILES, l.WEB, a.tabletPortrait, n.TABLET, t.subHeading, r.height24, l.TABLET, d, n.MOBILE, l.MOBILE, a.mobileLarge, t.paragraph, r.height20), G = e.section.withConfig({ componentId: "sc-2ce26870-0" })(["padding:", ";display:flex;justify-content:space-between;.rail-title{letter-spacing:2px;color:", ";text-transform:uppercase;font-size:", ";line-height:", ";font-family:", ";word-break:break-word;display:flex;margin-right:15px;font-weight:700;font-feature-settings:'liga' off,'clig' off;@media (max-width:", "px){font-size:", ";line-height:", ";}@media (max-width:", "px){font-size:", ";line-height:", ";}.rightArrow{margin-left:8px;}}@media (max-width:", "px){padding:", ";}@media (max-width:", "px){padding:", ";}"], l.WEB, c.white, t.title, r.height28, o.regular, a.tabletPortrait, t.subHeading, r.height20, a.mobileLarge, t.paragraph, r.EIGHTEEN, a.tabletPortrait, l.TABLET, d, l.MOBILE), U = e.span.withConfig({ componentId: "sc-2ce26870-1" })(["opacity:", ";transition:opacity 300ms ease-out;font-size:", ";line-height:", ";letter-spacing:2px;color:", ";float:right;cursor:pointer;@media (max-width:", "px){font-size:", ";line-height:", ";margin-right:24px;}@media (max-width:", "px){font-size:", ";line-height:", ";margin-right:16px;}"], (e2) => e2.visible ? 1 : 0, t.EIGHTEEN, r.TWENTY_FOUR, c.aqua, a.tabletPortrait, t.subHeading, r.height16, a.mobileLarge - 1, t.paragraph, r.height16), Y = ({ title: e2, cta: i2, visible: t2, id: a2, subType: n2, railType: o2, store_id: s2, useDirectDeepLink: l2 = false, className: r2 = "", redirectHandler: d2, railExpandEvent: c2, extraEventParams: B2 = {}, appendItemIdInRoute: W2 = true, auth: M2, tag: D2, isAdult: Y2 = false, rail_type: q, shouldAddSkipContentId: F, titleOverride: Q }) => {
+  var V, X, J, K, Z, $;
+  const ee = x(), ie = f(), te = null != (X = null == (V = null == i2 ? void 0 : i2.deeplink) ? void 0 : V.indexOf("?")) ? X : -1, ae = -1 !== te ? i2.deeplink.substring(te + 1) : "", ne = R(ae), oe = u((e3) => e3.cmsConfiguration), se = u((e3) => e3.cmsTranslation), { continueWatching: le } = (null == (K = null == (J = null == oe ? void 0 : oe.data) ? void 0 : J.modules) ? void 0 : K.menu) || {}, { enable: re = true } = le || {}, de = b(null == ($ = null == (Z = se.data) ? void 0 : Z.tvCore) ? void 0 : $.core, "railShowAll"), ce = (null == i2 ? void 0 : i2.title) || de, he = (i3) => {
+    const { event: t3, titleClick: l3 = false } = i3;
+    let { url: r3 = "#" } = i3;
+    null == t3 || t3.preventDefault(), r3 = r3 && N(r3) && encodeURI(r3), c2 && c2({ expansion_type: l3 ? S.TITLE : S.SHOW_MORE, ...B2 });
+    const x2 = !Y2 && ((null == (f2 = { tag: D2, railType: o2, continueWatchingEnable: re }) ? void 0 : f2.tag) === h.RECORDING ? p : (null == f2 ? void 0 : f2.railType) === g.RAIL_CONTINUE_WATCHING && (null == f2 ? void 0 : f2.continueWatchingEnable) ? m : "");
+    var f2;
+    if (D2 !== h.CMLS && D2 !== h.DISNEY) {
+      if (x2) pe(x2);
+      else if ((() => {
+        switch (n2) {
+          case P.SUBPAGE:
+            ee(H.updateSelectedId(a2)), ee(H.setIsAuthRoute(M2)), o2 !== g.RAIL_CONTINUE_WATCHING && (ee(H.setSubPageEndPoint(ne)), ee(H.setStoreId(s2)), ee(H.setSubPageTitle(Q || e2)), ee(H.setSubPageRailsTag(D2)), Q && ee(H.setSubPageTitleOverride(Q)));
+            break;
+          case P.ARCHIVE:
+          case P.SUBCOMPONENT:
+            ee(j.resetInitialState()), ee(j.setSubComponentId(a2)), ee(j.setSubComponentTitle(e2)), ee(j.setSubComponentStoreId(s2));
+        }
+      })(), d2 && d2(), r3) {
+        const e3 = r3.indexOf("?"), i4 = -1 === e3 ? r3 : r3.slice(0, e3), t4 = -1 === e3 ? "" : r3.slice(e3 + 1);
+        let n3 = "";
+        W2 && a2 && (n3 += "".concat(n3 ? "&" : "", "item_id=").concat(a2)), D2 && (n3 += "".concat(n3 ? "&" : "", "tag=").concat(D2)), Y2 && (n3 += "".concat(n3 ? "&" : "", "is_adult=").concat(Y2)), q && (n3 += "".concat(n3 ? "&" : "", "rail_type=").concat(q));
+        const o3 = [n3, t4].filter(Boolean).join("&");
+        r3 = "".concat(i4).concat(o3 ? "?".concat(o3) : ""), ie(r3);
+      }
+    } else y({ deeplink: r3, navigate: ie });
+  }, pe = (e3) => {
+    ie(O.MY_CONTENT), ee(L.setActiveTab(e3)), _(z.MY_CONTENT_TAB, e3);
+  }, ge = () => D2 === h.CMLS || D2 === h.DISNEY ? i2.deeplink : (null == i2 ? void 0 : i2.deeplink) ? l2 ? i2.deeplink : "/".concat(A(i2.deeplink)) : "";
+  return E.jsxs(G, { className: r2, children: [E.jsx(w, { level: "h2", className: "rail-title", children: E.jsxs(T, { to: ge(), onClick: (e3) => he({ event: e3, url: ge(), titleClick: true }), id: C(F), children: [Q || e2, i2 && i2.deeplink && E.jsx(v, { className: "rightArrow", children: E.jsx(I, { image: k, height: "14px", width: "8px" }) })] }, a2) }), i2 && ce && i2.deeplink && E.jsx(U, { visible: t2, className: "text-link", children: E.jsx(T, { to: ge(), onClick: (e3) => he({ event: e3, url: ge() }), children: ce }, a2) })] });
+};
+export { M as E, D as H, Y as R, B as a, W as b };

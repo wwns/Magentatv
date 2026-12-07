@@ -1,0 +1,13 @@
+{
+  "name": "magentatv-tizen5-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LAN proxy that lowers magentatv.pl JavaScript to Chrome 63 for Tizen 5.0 TVs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.0"
+  }
+}
