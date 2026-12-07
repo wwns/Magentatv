@@ -40,10 +40,10 @@ jobs:
     if: github.repository != 'Apps2Samsung/repository-template'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # The helper that edits repository.input.json, from Apps2Samsung/tizen-community-packages.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: Apps2Samsung/tizen-community-packages
           ref: main
