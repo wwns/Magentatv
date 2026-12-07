@@ -20,8 +20,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Verify MagentaTV.wgt
-        run: unzip -t MagentaTV.wgt
+      - name: Build and verify MagentaTV.wgt
+        run: |
+          rm -f MagentaTV.wgt
+          zip -X -9 -r MagentaTV.wgt config.xml index.html style.css app.js icon.png service
+          unzip -t MagentaTV.wgt
 
       - name: Create or update GitHub Release
         env:
