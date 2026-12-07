@@ -18,8 +18,7 @@ Paczka rozwiązuje to całkowicie lokalnie na telewizorze bez potrzeby włączon
 ## Instalacja na telewizorze
 
 1. Włącz **Tryb deweloperski** na telewizorze Samsung (panel **Apps** → wpisz z pilota `12345`, włącz *Developer Mode* i podaj IP komputera/telefonu).
-2. Pobierz `MagentaTV.wgt` (z [Releases](https://github.com/wwns/Magentatv/releases/latest)) i wgraj paczkę za pomocą **[Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung)** — możesz też dodać bezpośrednio to repozytorium w Apps2Samsung pod adresem:
-   `https://wwns.github.io/Magentatv/`
+2. Pobierz `MagentaTV.wgt` (z [Releases](https://github.com/wwns/Magentatv/releases/latest)) i wgraj paczkę za pomocą **[Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung)** — możesz też dodać bezpośrednio to repozytorium w Apps2Samsung pod adresem:https://wwns.github.io/Magentatv/
 3. Po instalacji możesz zmienić *Host PC IP* w trybie deweloperskim TV z powrotem na `127.0.0.1` i zrestartować telewizor.
 
 ## Struktura repozytorium
