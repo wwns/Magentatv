@@ -1,0 +1,17 @@
+{
+  "repository": {
+    "id": "io.github.wwns.magentatv",
+    "name": "wwns's Tizen apps",
+    "maintainer": "wwns",
+    "homepage": "https://github.com/wwns/Magentatv"
+  },
+  "providers": [
+    {
+      "id": "magentatv",
+      "category": "iptv",
+      "url": "wwns/Magentatv",
+      "displayName": "MagentaTV",
+      "source_url": "https://github.com/wwns/Magentatv"
+    }
+  ]
+}
